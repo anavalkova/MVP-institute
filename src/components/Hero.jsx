@@ -3,12 +3,10 @@ import { ArrowRight, Sparkles } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <section id="hero" style={{
+    <section id="hero" className="min-h-[75vh] md:min-h-screen pt-[75px] pb-[50px] px-7 md:pt-[120px] md:pb-[100px]" style={{
       position: 'relative',
-      minHeight: '100vh',
       display: 'flex', alignItems: 'center', justifyContent: 'center',
       overflow: 'hidden',
-      padding: '120px 28px 100px',
     }}>
       {/* Background grid */}
       <div style={{
@@ -42,14 +40,14 @@ export default function Hero() {
       }} />
 
       {/* Content */}
-      <div style={{ position: 'relative', zIndex: 1, maxWidth: '820px', textAlign: 'center' }}>
+      <div className="space-y-4 md:space-y-6" style={{ position: 'relative', zIndex: 1, maxWidth: '820px', textAlign: 'center' }}>
         {/* Badge */}
         <div className="fade-in-up" style={{
           display: 'inline-flex', alignItems: 'center', gap: '8px',
           background: 'rgba(138,43,226,0.12)',
           border: '1px solid rgba(138,43,226,0.28)',
           borderRadius: '100px', padding: '6px 16px',
-          marginBottom: '36px', fontSize: '12.5px', fontWeight: 600,
+          fontSize: '12.5px', fontWeight: 600,
           color: '#C084FC', letterSpacing: '0.6px', textTransform: 'uppercase',
         }}>
           <Sparkles size={12} strokeWidth={2.5} />
@@ -60,7 +58,7 @@ export default function Hero() {
         <h1 className="fade-in-up fade-in-up-delay-1" style={{
           fontSize: 'clamp(44px, 7vw, 80px)',
           fontWeight: 900, lineHeight: 1.08,
-          letterSpacing: '-2.5px', marginBottom: '24px',
+          letterSpacing: '-2.5px',
         }}>
           <span style={{ color: 'rgba(255,255,255,0.95)', display: 'block' }}>Building for the</span>
           <span className="gradient-text" style={{ display: 'block' }}>New Tomorrow.</span>
@@ -71,7 +69,7 @@ export default function Hero() {
           fontSize: 'clamp(15px, 2vw, 19px)',
           color: 'rgba(255,255,255,0.55)',
           lineHeight: 1.7, maxWidth: '600px',
-          margin: '0 auto 44px', fontWeight: 400,
+          margin: '0 auto', fontWeight: 400,
         }}>
           Free and premium resources for builders, professionals, and parents navigating the AI revolution — across three distinct branches.
         </p>

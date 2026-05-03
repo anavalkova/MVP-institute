@@ -40,8 +40,7 @@ export default function LiveSessions() {
   };
 
   return (
-    <section style={{
-      padding: '80px 28px 120px',
+    <section className="py-12 px-7 md:pt-[80px] md:pb-[120px]" style={{
       position: 'relative',
       overflow: 'hidden',
     }}>
@@ -59,9 +58,9 @@ export default function LiveSessions() {
 
       <div style={{ maxWidth: '1200px', margin: '0 auto', position: 'relative', zIndex: 1 }}>
         {/* Header */}
-        <div style={{
+        <div className="gap-4 md:gap-5 mb-8 md:mb-12" style={{
           display: 'flex', alignItems: 'center', justifyContent: 'space-between',
-          flexWrap: 'wrap', gap: '20px', marginBottom: '48px',
+          flexWrap: 'wrap',
         }}>
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '10px' }}>
@@ -166,10 +165,9 @@ export default function LiveSessions() {
         </div>
 
         {/* Upcoming sessions — blurred/locked */}
-        <div style={{
+        <div className="gap-3 md:gap-4" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))',
-          gap: '16px',
         }}>
           {UPCOMING.map((session) => (
             <div

@@ -28,13 +28,13 @@ export default function NewsletterSection() {
   return (
     <section
       id="newsletter"
+      className="py-12 px-7 md:py-[100px]"
       style={{
         position: 'relative',
         overflow: 'hidden',
         background: 'linear-gradient(160deg, #0d0020 0%, #130030 45%, #0a001e 100%)',
         borderTop: '1px solid rgba(138,43,226,0.22)',
         borderBottom: '1px solid rgba(138,43,226,0.22)',
-        padding: '100px 28px',
       }}
     >
       {/* Central purple glow */}
@@ -59,7 +59,7 @@ export default function NewsletterSection() {
         pointerEvents: 'none', zIndex: 0,
       }} />
 
-      <div style={{
+      <div className="space-y-4 md:space-y-6" style={{
         position: 'relative', zIndex: 1,
         maxWidth: '640px', margin: '0 auto',
         textAlign: 'center',
@@ -72,7 +72,7 @@ export default function NewsletterSection() {
           borderRadius: '100px', padding: '6px 16px',
           fontSize: '11.5px', fontWeight: 700,
           color: '#C084FC', letterSpacing: '1px',
-          textTransform: 'uppercase', marginBottom: '28px',
+          textTransform: 'uppercase',
         }}>
           <Mail size={12} strokeWidth={2.5} />
           Weekly Newsletter · Free Forever
@@ -82,7 +82,7 @@ export default function NewsletterSection() {
         <h2 style={{
           fontSize: 'clamp(36px, 5vw, 60px)',
           fontWeight: 900, lineHeight: 1.08,
-          letterSpacing: '-2px', marginBottom: '20px',
+          letterSpacing: '-2px',
           color: 'rgba(255,255,255,0.97)',
         }}>
           Stay Ahead of{' '}
@@ -99,8 +99,8 @@ export default function NewsletterSection() {
         {/* Subheadline */}
         <p style={{
           fontSize: '17px', color: 'rgba(255,255,255,0.6)',
-          lineHeight: 1.75, marginBottom: '44px',
-          maxWidth: '500px', margin: '0 auto 44px',
+          lineHeight: 1.75,
+          maxWidth: '500px', margin: '0 auto',
         }}>
           Weekly insights on AI-powered products, career evolution, and mindful parenting — plus first access to new content as it drops.
         </p>

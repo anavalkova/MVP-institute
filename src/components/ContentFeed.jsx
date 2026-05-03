@@ -43,9 +43,9 @@ export default function ContentFeed() {
   }, [materials, activeTab]);
 
   return (
-    <section id="library" style={{ padding: '80px 28px 100px', maxWidth: '1200px', margin: '0 auto' }}>
+    <section id="library" className="py-12 px-7 md:pt-[80px] md:pb-[100px]" style={{ maxWidth: '1200px', margin: '0 auto' }}>
       {/* Header */}
-      <div style={{ marginBottom: '40px' }}>
+      <div className="mb-6 md:mb-10">
         <p style={{
           fontSize: '12px', fontWeight: 700, letterSpacing: '2px',
           textTransform: 'uppercase', color: '#8A2BE2', marginBottom: '10px',
@@ -111,11 +111,7 @@ export default function ContentFeed() {
       </div>
 
       {/* Grid — always exactly 6 tiles */}
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(3, 1fr)',
-        gap: '20px',
-      }}>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
         {displayed.map(item => <MaterialCard key={item.id} item={item} />)}
       </div>
 

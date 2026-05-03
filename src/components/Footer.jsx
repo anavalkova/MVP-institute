@@ -27,13 +27,13 @@ const LINKS = {
 
 export default function Footer() {
   return (
-    <footer style={{ borderTop: '1px solid rgba(255,255,255,0.07)', padding: '72px 28px 44px' }}>
+    <footer className="pt-12 pb-8 px-7 md:pt-[72px] md:pb-[44px]" style={{ borderTop: '1px solid rgba(255,255,255,0.07)' }}>
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
 
         {/* Social strip */}
-        <div style={{
+        <div className="mb-8 md:mb-16" style={{
           display: 'flex', alignItems: 'center', justifyContent: 'center',
-          gap: '16px', marginBottom: '64px', flexWrap: 'wrap',
+          gap: '16px', flexWrap: 'wrap',
         }}>
           <span style={{ fontSize: '13px', color: 'rgba(255,255,255,0.38)', fontWeight: 500 }}>
             Follow the journey
@@ -66,11 +66,7 @@ export default function Footer() {
         </div>
 
         {/* Links grid */}
-        <div style={{
-          display: 'grid',
-          gridTemplateColumns: '2fr repeat(4, 1fr)',
-          gap: '48px', marginBottom: '64px',
-        }}>
+        <div className="grid grid-cols-2 md:grid-cols-[2fr_repeat(4,1fr)] gap-6 md:gap-12 mb-8 md:mb-16">
           {/* Brand */}
           <div>
             <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none', marginBottom: '14px' }}>
