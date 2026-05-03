@@ -75,7 +75,7 @@ export default function NewsletterSection() {
           textTransform: 'uppercase',
         }}>
           <Mail size={12} strokeWidth={2.5} />
-          Weekly Newsletter · Free Forever
+          Monthly Newsletter · Free Forever
         </div>
 
         {/* Headline */}
@@ -102,7 +102,7 @@ export default function NewsletterSection() {
           lineHeight: 1.75,
           maxWidth: '500px', margin: '0 auto',
         }}>
-          Weekly insights on AI-powered products, career evolution, and mindful parenting — plus first access to new content as it drops.
+          Monthly insights on AI-powered products, career evolution, and mindful parenting — plus first access to new content as it drops.
         </p>
 
         {/* Form */}
@@ -187,7 +187,7 @@ export default function NewsletterSection() {
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             gap: '24px', marginTop: '20px', flexWrap: 'wrap',
           }}>
-            {['Free, always', 'Weekly digest', 'No spam, ever'].map(label => (
+            {['Free, always', 'Monthly digest', 'No spam, ever'].map(label => (
               <div key={label} style={{
                 display: 'flex', alignItems: 'center', gap: '6px',
                 fontSize: '12.5px', color: 'rgba(255,255,255,0.42)', fontWeight: 500,

@@ -8,22 +8,20 @@ const SOCIAL = [
 ];
 
 const PLATFORM_LINKS = [
-  { label: 'Library', path: '/library' },
-  { label: 'Branches', path: '/#branches' },
-  { label: 'Pricing',  path: '#' },
-  { label: 'Roadmap',  path: '#' },
+  { label: 'Library',  path: '/library' },
+  { label: 'Partners', path: '/partners' },
+  { label: 'Team',     path: '/team' },
 ];
 
-const LINKS = {
-  Platform: ['Library', 'Branches', 'Pricing', 'Roadmap'],
-  Branches: [
-    { label: 'Product MVP',      path: '/branch/product' },
-    { label: 'Professional MVP', path: '/branch/professional' },
-    { label: 'Parenting MVP',    path: '/branch/parenting' },
-  ],
-  Company: ['About', 'Blog', 'Careers', 'Press'],
-  Legal: ['Privacy', 'Terms', 'Cookies'],
-};
+const BRANCH_LINKS = [
+  { label: 'Product MVP',      path: '/branch/product' },
+  { label: 'Professional MVP', path: '/branch/professional' },
+  { label: 'Parenting MVP',    path: '/branch/parenting' },
+];
+
+const LEGAL_LINKS = [
+  { label: 'Terms & Conditions', path: '/terms' },
+];
 
 export default function Footer() {
   return (
@@ -66,7 +64,7 @@ export default function Footer() {
         </div>
 
         {/* Links grid */}
-        <div className="grid grid-cols-2 md:grid-cols-[2fr_repeat(4,1fr)] gap-6 md:gap-12 mb-5 md:mb-10">
+        <div className="grid grid-cols-2 md:grid-cols-[2fr_repeat(3,1fr)] gap-6 md:gap-12 mb-5 md:mb-10">
           {/* Brand */}
           <div>
             <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none', marginBottom: '14px' }}>
@@ -111,29 +109,12 @@ export default function Footer() {
               Branches
             </p>
             <ul style={{ listStyle: 'none' }}>
-              {LINKS.Branches.map(({ label, path }) => (
+              {BRANCH_LINKS.map(({ label, path }) => (
                 <li key={label} style={{ marginBottom: '10px' }}>
                   <Link to={path} style={{ color: 'rgba(255,255,255,0.5)', textDecoration: 'none', fontSize: '13.5px', transition: 'color 0.2s' }}
                     onMouseEnter={e => (e.target.style.color = '#C084FC')}
                     onMouseLeave={e => (e.target.style.color = 'rgba(255,255,255,0.5)')}
                   >{label}</Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Company */}
-          <div>
-            <p style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '1.5px', textTransform: 'uppercase', color: 'rgba(255,255,255,0.5)', marginBottom: '16px' }}>
-              Company
-            </p>
-            <ul style={{ listStyle: 'none' }}>
-              {LINKS.Company.map(item => (
-                <li key={item} style={{ marginBottom: '10px' }}>
-                  <a href="#" style={{ color: 'rgba(255,255,255,0.5)', textDecoration: 'none', fontSize: '13.5px', transition: 'color 0.2s' }}
-                    onMouseEnter={e => (e.target.style.color = 'rgba(255,255,255,0.82)')}
-                    onMouseLeave={e => (e.target.style.color = 'rgba(255,255,255,0.5)')}
-                  >{item}</a>
                 </li>
               ))}
             </ul>
@@ -145,12 +126,12 @@ export default function Footer() {
               Legal
             </p>
             <ul style={{ listStyle: 'none' }}>
-              {LINKS.Legal.map(item => (
-                <li key={item} style={{ marginBottom: '10px' }}>
-                  <a href="#" style={{ color: 'rgba(255,255,255,0.5)', textDecoration: 'none', fontSize: '13.5px', transition: 'color 0.2s' }}
+              {LEGAL_LINKS.map(({ label, path }) => (
+                <li key={label} style={{ marginBottom: '10px' }}>
+                  <Link to={path} style={{ color: 'rgba(255,255,255,0.5)', textDecoration: 'none', fontSize: '13.5px', transition: 'color 0.2s' }}
                     onMouseEnter={e => (e.target.style.color = 'rgba(255,255,255,0.82)')}
                     onMouseLeave={e => (e.target.style.color = 'rgba(255,255,255,0.5)')}
-                  >{item}</a>
+                  >{label}</Link>
                 </li>
               ))}
             </ul>

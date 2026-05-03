@@ -5,7 +5,7 @@ const UPCOMING = [
   {
     title: 'Building Your First AI Agent: Live Workshop',
     host: 'Product Team',
-    date: 'Coming Q3 2025',
+    date: 'Coming Soon',
     branch: 'Product',
     color: '#8A2BE2',
     attendees: '—',
@@ -13,7 +13,7 @@ const UPCOMING = [
   {
     title: 'Career Reinvention AMA: The AI-Era PM',
     host: 'Professional Branch',
-    date: 'Coming Q3 2025',
+    date: 'Coming Soon',
     branch: 'Professional',
     color: '#A855F7',
     attendees: '—',
@@ -21,7 +21,7 @@ const UPCOMING = [
   {
     title: 'Family AI Summit: Navigating the Home Frontier',
     host: 'Parenting Branch',
-    date: 'Coming Q4 2025',
+    date: 'Coming Soon',
     branch: 'Parenting',
     color: '#C084FC',
     attendees: '—',
