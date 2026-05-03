@@ -11,7 +11,7 @@ import Library from './pages/Library';
 export default function App() {
   return (
     <BrowserRouter>
-      <div style={{ backgroundColor: '#050505', minHeight: '100vh' }}>
+      <div className="overflow-x-hidden" style={{ backgroundColor: '#050505', minHeight: '100vh' }}>
         <Nav />
         <main>
           <Routes>

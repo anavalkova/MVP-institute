@@ -27,11 +27,11 @@ const LINKS = {
 
 export default function Footer() {
   return (
-    <footer className="pt-12 pb-8 px-7 md:pt-[72px] md:pb-[44px]" style={{ borderTop: '1px solid rgba(255,255,255,0.07)' }}>
+    <footer className="pt-8 pb-6 px-4 md:px-7 md:pt-[48px] md:pb-[32px]" style={{ borderTop: '1px solid rgba(255,255,255,0.07)' }}>
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
 
         {/* Social strip */}
-        <div className="mb-8 md:mb-16" style={{
+        <div className="mb-5 md:mb-10" style={{
           display: 'flex', alignItems: 'center', justifyContent: 'center',
           gap: '16px', flexWrap: 'wrap',
         }}>
@@ -66,7 +66,7 @@ export default function Footer() {
         </div>
 
         {/* Links grid */}
-        <div className="grid grid-cols-2 md:grid-cols-[2fr_repeat(4,1fr)] gap-6 md:gap-12 mb-8 md:mb-16">
+        <div className="grid grid-cols-2 md:grid-cols-[2fr_repeat(4,1fr)] gap-6 md:gap-12 mb-5 md:mb-10">
           {/* Brand */}
           <div>
             <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none', marginBottom: '14px' }}>

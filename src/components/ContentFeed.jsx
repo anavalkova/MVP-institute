@@ -43,7 +43,7 @@ export default function ContentFeed() {
   }, [materials, activeTab]);
 
   return (
-    <section id="library" className="py-12 px-7 md:pt-[80px] md:pb-[100px]" style={{ maxWidth: '1200px', margin: '0 auto' }}>
+    <section id="library" className="py-6 px-4 md:px-7 md:py-[30px]" style={{ maxWidth: '1200px', margin: '0 auto' }}>
       {/* Header */}
       <div className="mb-6 md:mb-10">
         <p style={{

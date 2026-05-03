@@ -28,7 +28,7 @@ export default function NewsletterSection() {
   return (
     <section
       id="newsletter"
-      className="py-12 px-7 md:py-[100px]"
+      className="py-6 px-4 md:px-7 md:py-[30px]"
       style={{
         position: 'relative',
         overflow: 'hidden',

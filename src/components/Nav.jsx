@@ -106,8 +106,8 @@ export default function Nav() {
       borderBottom: (scrolled || branchesOpen) ? '1px solid rgba(255,255,255,0.07)' : '1px solid transparent',
     }}>
       {/* ── Main bar ─────────────────────────────────────────────────────── */}
-      <div style={{
-        maxWidth: '1200px', margin: '0 auto', padding: '0 28px',
+      <div className="px-4 md:px-7" style={{
+        maxWidth: '1200px', margin: '0 auto',
         display: 'flex', alignItems: 'center', justifyContent: 'space-between',
         height: '64px',
       }}>
@@ -127,8 +127,8 @@ export default function Nav() {
           </span>
         </Link>
 
-        {/* Center links */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
+        {/* Center links — desktop only */}
+        <div className="hidden md:flex items-center gap-1">
           <Link to="/library" style={{
             color: 'rgba(255,255,255,0.55)', textDecoration: 'none',
             fontSize: '13.5px', fontWeight: 500, padding: '6px 12px',
@@ -287,29 +287,34 @@ export default function Nav() {
           </a>
         </div>
 
-        {/* Right: social icons + CTA */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexShrink: 0 }}>
-          {SOCIAL.map(({ icon: Icon, href, label }) => (
-            <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label}
-              style={{
-                width: '32px', height: '32px', borderRadius: '7px',
-                background: 'rgba(255,255,255,0.06)',
-                border: '1px solid rgba(255,255,255,0.09)',
-                display: 'flex', alignItems: 'center', justifyContent: 'center',
-                color: 'rgba(255,255,255,0.5)', textDecoration: 'none',
-                transition: 'all 0.2s',
-              }}
-              onMouseEnter={e => { e.currentTarget.style.background = 'rgba(138,43,226,0.18)'; e.currentTarget.style.borderColor = 'rgba(138,43,226,0.4)'; e.currentTarget.style.color = '#C084FC'; }}
-              onMouseLeave={e => { e.currentTarget.style.background = 'rgba(255,255,255,0.06)'; e.currentTarget.style.borderColor = 'rgba(255,255,255,0.09)'; e.currentTarget.style.color = 'rgba(255,255,255,0.5)'; }}
-            >
-              <Icon size={14} />
-            </a>
-          ))}
+        {/* Right: social icons + CTA (desktop) / burger (mobile) */}
+        <div className="flex items-center gap-2 flex-shrink-0">
+          {/* Social icons — desktop only */}
+          <div className="hidden md:flex items-center gap-2">
+            {SOCIAL.map(({ icon: Icon, href, label }) => (
+              <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label}
+                style={{
+                  width: '32px', height: '32px', borderRadius: '7px',
+                  background: 'rgba(255,255,255,0.06)',
+                  border: '1px solid rgba(255,255,255,0.09)',
+                  display: 'flex', alignItems: 'center', justifyContent: 'center',
+                  color: 'rgba(255,255,255,0.5)', textDecoration: 'none',
+                  transition: 'all 0.2s',
+                }}
+                onMouseEnter={e => { e.currentTarget.style.background = 'rgba(138,43,226,0.18)'; e.currentTarget.style.borderColor = 'rgba(138,43,226,0.4)'; e.currentTarget.style.color = '#C084FC'; }}
+                onMouseLeave={e => { e.currentTarget.style.background = 'rgba(255,255,255,0.06)'; e.currentTarget.style.borderColor = 'rgba(255,255,255,0.09)'; e.currentTarget.style.color = 'rgba(255,255,255,0.5)'; }}
+              >
+                <Icon size={14} />
+              </a>
+            ))}
+          </div>
 
+          {/* Join Free — desktop only */}
           <button
+            className="hidden md:flex items-center"
             onClick={handleJoinFree}
             style={{
-              display: 'flex', alignItems: 'center', gap: '6px',
+              gap: '6px',
               background: 'linear-gradient(135deg, #8A2BE2, #6B1CC7)',
               border: '1px solid rgba(138,43,226,0.35)',
               color: 'white', padding: '8px 18px',
@@ -323,25 +328,28 @@ export default function Nav() {
             Join Free
           </button>
 
-          {/* Mobile toggle */}
+          {/* Burger — mobile only, 44×44 touch target */}
           <button
+            className="md:hidden flex items-center justify-center"
             onClick={() => setMobileOpen(o => !o)}
+            aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
             style={{
+              width: '44px', height: '44px',
               background: 'none', border: 'none',
-              color: 'rgba(255,255,255,0.7)', cursor: 'pointer', padding: '4px',
+              color: 'rgba(255,255,255,0.8)', cursor: 'pointer',
             }}
           >
-            {mobileOpen ? <X size={20} /> : <Menu size={20} />}
+            {mobileOpen ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
       </div>
 
       {/* ── Mobile drawer ─────────────────────────────────────────────────── */}
       {mobileOpen && (
-        <div style={{
+        <div className="px-4 pb-6" style={{
           background: 'rgba(7,7,7,0.98)', backdropFilter: 'blur(24px)',
           borderTop: '1px solid rgba(255,255,255,0.07)',
-          padding: '12px 28px 28px',
+          paddingTop: '12px',
         }}>
           <Link to="/library" onClick={() => setMobileOpen(false)} style={{ display: 'block', color: 'rgba(255,255,255,0.75)', textDecoration: 'none', padding: '14px 0', fontSize: '15px', fontWeight: 500, borderBottom: '1px solid rgba(255,255,255,0.06)' }}>Library</Link>
 

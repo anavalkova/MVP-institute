@@ -3,7 +3,7 @@ import { ArrowRight, Sparkles } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <section id="hero" className="min-h-[75vh] md:min-h-screen pt-[75px] pb-[50px] px-7 md:pt-[120px] md:pb-[100px]" style={{
+    <section id="hero" className="pt-[75px] pb-6 px-4 md:px-7 md:pt-[80px] md:pb-[30px]" style={{
       position: 'relative',
       display: 'flex', alignItems: 'center', justifyContent: 'center',
       overflow: 'hidden',
@@ -109,7 +109,7 @@ export default function Hero() {
       {/* Bottom fade to next section */}
       <div style={{
         position: 'absolute', bottom: 0, left: 0, right: 0,
-        height: '180px',
+        height: '80px',
         background: 'linear-gradient(to bottom, transparent, #050505)',
         zIndex: 1, pointerEvents: 'none',
       }} />

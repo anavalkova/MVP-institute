@@ -40,7 +40,7 @@ export default function LiveSessions() {
   };
 
   return (
-    <section className="py-12 px-7 md:pt-[80px] md:pb-[120px]" style={{
+    <section className="py-6 px-4 md:px-7 md:py-[30px]" style={{
       position: 'relative',
       overflow: 'hidden',
     }}>

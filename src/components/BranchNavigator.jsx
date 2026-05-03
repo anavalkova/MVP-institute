@@ -161,8 +161,8 @@ function BranchCard({ branch }) {
 
 export default function BranchNavigator() {
   return (
-    <section id="branches" className="py-12 px-7 md:py-[100px]" style={{ maxWidth: '1200px', margin: '0 auto' }}>
-      <div className="text-center mb-8 md:mb-16">
+    <section id="branches" className="py-6 px-4 md:px-7 md:py-[30px]" style={{ maxWidth: '1200px', margin: '0 auto' }}>
+      <div className="text-center mb-5 md:mb-6">
         <p style={{
           fontSize: '12px', fontWeight: 700, letterSpacing: '2px',
           textTransform: 'uppercase', color: '#8A2BE2', marginBottom: '12px',
@@ -184,10 +184,7 @@ export default function BranchNavigator() {
         </p>
       </div>
 
-      <div className="gap-4 md:gap-5" style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
-      }}>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5">
         {BRANCHES.map(branch => <BranchCard key={branch.id} branch={branch} />)}
       </div>
     </section>
